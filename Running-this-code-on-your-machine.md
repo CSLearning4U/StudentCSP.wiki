@@ -18,7 +18,7 @@ You might have `pip` and not even know it. Run `$ pip --version` to find out
 If something like this happens, you have `pip`!
 
     MyComputer:~ myname$ pip --version
-    pip 8.1.1 from /Users/katie/anaconda/lib/python2.7/site-packages (python 2.7)
+    pip 8.1.1 from /Users/myname/anaconda/lib/python2.7/site-packages (python 2.7)
 
 If something like this happens, you don't have `pip`.
 
