@@ -10,7 +10,7 @@ After being built, the ebook is "served" at a particular location. The people be
 
 In order to do the building and serving described above, you'll need a tool called `runestone`. `runestone` is built in Python, and so to install it, we recommend using `pip`, the Python Package Installer. 
 
-Below are minimalist instructions for installing `runestone` that assume you are familiar with the command line and already have Python. There is another wiki page with [Detailed instructions for installing runestone], if you're not familiar with the command line or are unsure if you have Python.
+Below are minimalist instructions for installing `runestone` that assume you are familiar with the command line and already have Python. There is another wiki page with [[Detailed instructions for installing runestone]], which you should check out if you're unfamiliar with the command line or are unsure if you have Python.
 
 ###Step 1: Make sure you have `pip`
 You might have `pip` and not even know it. Run `$ pip --version` to find out
