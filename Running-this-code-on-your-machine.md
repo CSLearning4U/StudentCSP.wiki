@@ -35,7 +35,7 @@ If the installation process pauses and asks a question, press enter to accept th
 
 ## Building and serving the ebook
 
-Before you build and serve the ebook on your machine, you'll need a copy of the ebook. Check out [Getting your own fork of the ebook] if you're not sure about the best way to do that.
+Before you build and serve the ebook on your machine, you'll need a copy of the ebook. Check out [[Getting your own fork of the ebook]] if you're not sure about the best way to do that.
 
 Once you have the ebook files on your computer, you'll need to navigate into that folder in the command line. You want to be inside the root folder of the ebook, where the `_sources` folder and `pavement.py` file are.
 
