@@ -6,7 +6,7 @@ We want all collaborators to have a Github account so it's clear who made which 
 
 Git is a program that allows people to track changes to their projects and collaborate with others on projects hosted in places like Github. We are going to use the command-line version of git because we are advanced users.
 
-Install command-line git by going to [git-scm.com/book/en/v2/Getting-Started-Installing-Git](git-scm.com/book/en/v2/Getting-Started-Installing-Git). Look for your operating system and read carefully to find the right link to the installation package.
+Install command-line git by going to [git-scm.com/book/en/v2/Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git). Look for your operating system and read carefully to find the right link to the installation package.
 
 ##Step 2: Fork the repository on Github
 
