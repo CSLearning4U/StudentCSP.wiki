@@ -8,19 +8,22 @@ Wish the following content will be helpful for new developers who want to contri
 ## Major Technologies Used for [Runestone Components](https://github.com/RunestoneInteractive/RunestoneComponents):
 - Python
     - Python 2
-    - Sphinx (DocUtil)
+    - [Sphinx](http://www.sphinx-doc.org/)
         - reStructuredText (.rst)
+        - [Writing Sphinx Extensions](http://www.sphinx-doc.org/en/1.5.3/extdev/tutorial.html)
     - Basic Python Packaging
-        - The Github repo has some info on setting up. You don't necessarily need virtualenv, using Conda is fine.
+        - The Github repo has some info on setting up. You don't necessarily need virtualenv, using [Conda](https://conda.io/docs/intro.html) is fine.
 
 - Web Technologies
     - Front-end
         - JavaScript
-        - CodeMirror library (heavily relied on by ActiveCode)
+        - [CodeMirror](https://codemirror.net/) library (heavily relied on by ActiveCode)
         - Bootstrap Framework (v2-3)
         - JQuery
     - Back-end(for Runestone Server)
         - Web2Py (In most cases you won't touch it)
+
+> There are plenty of free online tutorials on web technologies mentioned above.
 
 ---
 
