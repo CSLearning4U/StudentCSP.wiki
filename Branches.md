@@ -3,8 +3,10 @@
 There are a few different branches in this ebook. Here are the important ones:
 
 ### master
- - where all new improvements to the ebook go.
- - the source for the version of the ebook accessible from the Runestone Interactive library.
+ - the source for the version of the ebook accessible from the Runestone Interactive library. Auto-updates.
+
+### dev
+ - where all new improvements to the ebook go. Periodically, this will be merged into master.
 
 ### Dec2015
  - also known as the "A" ebook. It has core features, but no "extra" features.
