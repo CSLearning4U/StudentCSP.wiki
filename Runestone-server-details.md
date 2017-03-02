@@ -1,6 +1,6 @@
 ## Autoupdating
 
-Certain branches are set to *autoupdate*, which means that any changes pushed to their Github repo will be reflected in the online version of the ebook automatically, within less than an hour. This is why it's so important to check changes locally before pushing!
+Certain branches are set to *autoupdate*, which means that any changes pushed to their Github repo will be reflected in the online version of the ebook automatically, typically in about an hour. This is why it's so important to check changes locally before pushing!
 
 |       Branch |  Autoupdate?  | Must be re-built by Runestone Interactive | 
 |-------------:|:-------------:|:-----------------------------------------:|
