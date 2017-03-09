@@ -63,5 +63,4 @@ Type in localhost:8000 in your web browser, and you should see the ebook!
 
 When you want to build again, type control + C into the terminal window where you ran the serve command. That should stop the serving and return your prompt. 
 
-## Helpful Infographic
-![Diagram of Runestone](https://drive.google.com/file/d/0Bw74ptpJuFQ8MzMtNzVfMl95STA/view?usp=sharing)
+
