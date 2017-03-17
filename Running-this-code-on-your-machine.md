@@ -63,5 +63,5 @@ Type in localhost:8000 in your web browser, and you should see the ebook!
 
 When you want to build again, type control + C into the terminal window where you ran the serve command. That should stop the serving and return your prompt. 
 
-[[https://github.com/DomKynkor/a-single-picture/Runestone.jpg|alt=Runestone Diagram]]
+[[https://github.com/DomKynkor/a-single-picture/blob/master/Runestone.jpg|alt=Runestone Diagram]]
 
