@@ -1,6 +1,4 @@
 
-# Media API Implementation
-
 By Ruinan Wang and David Tran
 
 ## Goal
