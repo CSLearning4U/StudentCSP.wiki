@@ -1,4 +1,4 @@
-##Welcome to the StudentCSP wiki!
+Welcome to the StudentCSP wiki!
 
 The goal of this wiki is to give context to the goals of this ebook, and explain how the code and development of the code works. Hopefully this wiki will make things easier for newcomers.
 
