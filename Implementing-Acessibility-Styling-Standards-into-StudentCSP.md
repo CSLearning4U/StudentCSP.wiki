@@ -1,0 +1,3 @@
+- Modified Bootstrap buttons to meet WCAG 2.0 AA compliance.
+- Modified Navigation Bar to have different styling for keyboard and non-keyboard users.
+- Inverting Colors on Bootstrap Button Hover to increase contrast for the visually impaired.
