@@ -1,0 +1,1 @@
+My work concerned the audio tour feature for coding examples in the eBooks.  I initially investigated why this feature wan't working in the Teacher CSP eBook and reported my findings to Katie. Then, I took on the task of finding and correcting bugs, revamping the UI and refactoring the code in activecode.js file. I primarily used JavaScript and jQuery in my code.
