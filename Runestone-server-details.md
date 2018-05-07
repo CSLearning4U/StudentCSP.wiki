@@ -2,6 +2,8 @@
 
 Certain branches are set to *autoupdate*, which means that any changes pushed to their Github repo will be reflected in the online version of the ebook automatically, typically in about an hour. This autoupdating happens because the book gets built automatically on a Jenkins server whenever there is a change in the Github repo, and it takes about an hour for the build to happen. 
 
+You can check the build status on the Jenkins status sever by logging into http://bnmnetp.me:8088. You will need special permissions to do this.
+
 This auto-updating is why it's so important to check changes locally before pushing! It is also why we have a dev branch that new changes get pushed to, so they can be double-checked before they get merged into master.
 
 |       Branch |  Autoupdates  | Must be re-built by Runestone Interactive | Not connected to a live ebook |
